@@ -39,7 +39,7 @@ const listing = {
     name: 'James Taylor',
     brokerage: 'Homestead Real Estate LLC',
     phone: '720-340-6743',
-    email: '',
+    email: 'JamesTaylorHomeSales@gmail.com',
     showingUrl: ''       // Optional HTTPS link to a scheduling service
   }
 };
